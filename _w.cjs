@@ -1,0 +1,1 @@
+const fs=require("fs");const b=fs.readFileSync("_b","utf8").replace(/s+/g,"");const buf=Buffer.from(b,"base64");fs.mkdirSync("server/images",{recursive:true});fs.writeFileSync("server/images/"+process.argv[2],buf);console.log(process.argv[2],buf.length,buf.slice(0,3).toString("hex"),buf.slice(-2).toString("hex"));

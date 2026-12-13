@@ -1,0 +1,8 @@
+.main-topbar-buffer {
+  margin-top: 72px;
+}
+
+.main-grid-item {
+  min-height: calc(100vh - 96px);
+  padding: 16px;
+}
